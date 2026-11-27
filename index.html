@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Asmitha Banu's student portfolio - Artificial Intelligence and Data Science.">
+  <title>Asmitha Banu | AI & Data Science Student</title>
+  <style>
+    :root{--navy:#14213d;--blue:#3157a4;--pale:#eef3ff;--ink:#20283a;--muted:#647089;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7f9fd;line-height:1.65}
+    a{color:var(--blue);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{width:min(1050px,92%);margin:auto}
+    header{background:var(--white);position:sticky;top:0;z-index:5;border-bottom:1px solid #e6eaf2}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:18px}
+    .brand{font-weight:800;color:var(--navy);font-size:1.1rem}
+    nav .links{display:flex;gap:20px;flex-wrap:wrap;font-size:.93rem}
+    .hero{background:linear-gradient(130deg,#14213d,#3157a4);color:white;padding:78px 0 72px}
+    .hero p{max-width:680px;color:#e2e9ff}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:bold;color:#cbd8ff}
+    h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.1;margin:12px 0}
+    .hero .intro{font-size:1.15rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .btn{display:inline-block;padding:11px 18px;border-radius:9px;font-weight:bold;background:white;color:var(--navy)}
+    .btn.secondary{background:transparent;border:1px solid #cbd8ff;color:white}
+    section{padding:54px 0}
+    h2{font-size:1.8rem;color:var(--navy);margin:0 0 20px}
+    .sub{color:var(--muted);margin-top:-12px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .card{background:white;border:1px solid #e7ebf3;border-radius:15px;padding:22px;box-shadow:0 5px 20px rgba(20,33,61,.04)}
+    .card h3{margin:0 0 8px;color:var(--navy)}
+    .tag{display:inline-block;background:var(--pale);color:#294a91;border-radius:20px;padding:5px 10px;font-size:.82rem;margin:4px 5px 0 0}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .project{border-top:4px solid var(--blue)}
+    .note{font-size:.9rem;color:var(--muted)}
+    .contact{background:#eef3ff}
+    footer{text-align:center;padding:24px;color:var(--muted);font-size:.9rem}
+    @media(max-width:700px){nav{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.hero{padding:58px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">ASMITHA BANU</div>
+      <div class="links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">B.Tech Student · Artificial Intelligence and Data Science</div>
+      <h1>Hi, I'm Asmitha Banu.</h1>
+      <p class="intro">I am a second-year B.Tech student in Artificial Intelligence and Data Science at Dr. N.G.P. Institute of Technology. I am interested in technology, programming and using AI to build practical solutions. I enjoy learning new tools and turning ideas into working projects.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">View my projects</a>
+        <a class="btn secondary" href="https://github.com/AsmithaBanu27" target="_blank" rel="noopener">GitHub profile</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/asmitha-banu-a" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>I am a second-year B.Tech student specialising in Artificial Intelligence and Data Science at Dr. N.G.P. Institute of Technology. I am building my knowledge in programming, machine learning and natural language processing. I am looking for opportunities to learn from real-world projects, improve my technical skills and contribute with curiosity and dedication.</p>
+      </div>
+    </div>
+  </section>
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills & Areas of Interest</h2>
+      <div class="card">
+        <div class="skills">
+          <span class="tag">Python</span><span class="tag">C Programming</span><span class="tag">Machine Learning</span>
+          <span class="tag">Natural Language Processing</span><span class="tag">TF-IDF</span><span class="tag">Logistic Regression</span>
+          <span class="tag">Google Colab</span><span class="tag">Hugging Face</span><span class="tag">GitHub</span>
+        </div>
+        <p class="note">Keep only the skills you can confidently explain in an interview. Add other tools you have used as you gain experience.</p>
+      </div>
+    </div>
+  </section>
+  <section id="projects">
+    <div class="wrap">
+      <h2>Featured Project</h2>
+      <p class="sub">A student software prototype</p>
+      <div class="card project">
+        <h3>Mental Health Early Warning from Text</h3>
+        <p>A student prototype that analyses text and identifies patterns that may relate to four categories: Anxiety, Depression, Normal and Suicidal. The project explores how natural language processing and machine learning can support early awareness.</p>
+        <p><strong>Tools and methods:</strong> Python, Google Colab, Hugging Face dataset, TF-IDF, Logistic Regression, sentiment analysis, moving average and rule-based pattern detection.</p>
+        <p><strong>Dataset:</strong> <a href="https://huggingface.co/datasets/ourafla/Mental-Health_Text-Classification_Dataset" target="_blank" rel="noopener">Mental Health Text Classification Dataset – Hugging Face</a></p>
+        <p class="note"><strong>Important:</strong> This is an educational prototype, not a clinical diagnosis tool. It does not replace professional mental-health assessment.</p>
+        <p><strong>Demo:</strong> <a href="https://ai.studio/apps/7aa7427d-bf4f-4361-9928-0b3bb3e37dbe?fullscreenApplet=true" target="_blank" rel="noopener">Open project demo</a></p>
+      </div>
+    </div>
+  </section>
+  <section id="education">
+    <div class="wrap">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>B.Tech – Artificial Intelligence and Data Science</h3>
+        <p><strong>Dr. N.G.P. Institute of Technology</strong></p>
+        <p>Current year: 2nd Year</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact & Profiles</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Professional profiles</h3>
+          <p><a href="https://github.com/AsmithaBanu27" target="_blank" rel="noopener">GitHub – AsmithaBanu27</a></p>
+          <p><a href="https://www.linkedin.com/in/asmitha-banu-a" target="_blank" rel="noopener">LinkedIn – Asmitha Banu</a></p>
+        </div>
+        <div class="card">
+          <h3>Email</h3>
+          <p>[Add your professional email address]</p>
+          <p class="note">Replace this line with an email address you check regularly for internship updates.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Asmitha Banu · Student Portfolio</footer>
+</body>
+</html>
